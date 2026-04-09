@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KatherineAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f551e7a65596abfbdaa0865ae1c7c085fc0fe84c")]
 [assembly: System.Reflection.AssemblyProductAttribute("KatherineAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KatherineAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
