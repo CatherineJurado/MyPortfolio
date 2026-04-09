@@ -1,0 +1,73 @@
+﻿@page "/"
+<PageTitle>My Digital Portfolio</PageTitle>
+
+@* The main container that centers everything and adds top margin (mt-5) *@
+<div class="container mt-5">
+    
+    @* --- PROFILE SECTION --- *@
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            
+            @* Profile Picture: Make sure to add an image to your wwwroot/images folder! *@
+            @* The 'rounded-circle' class makes it a perfect circle. *@
+            <img src="images/katherine.jpg" alt="Profile Picture" class="rounded-circle mb-3 shadow" style="width: 180px; height: 180px; object-fit: cover;" />
+
+            @* Main Headers *@
+            <h1 class="display-4 fw-bold">Hello, I'm Katherine Jurado</h1>
+            <h3 class="text-muted">BSIT Student</h3>
+
+            @* Bio paragraph. The 'lead' class makes the text slightly larger and easier to read. *@
+            <p class="lead mt-4">
+                I'm Catherine Jurado, 19 years old – a loving daughter and caring "ate" (older sister). I can be nonchalant sometimes, but my demeanor depends on the people I’m with. I’m easy to approach, enjoy listening to music, and have a knack for singing and dancing. I also love reading books occasionally and spending time on activities I’m passionate about.
+            </p>
+        </div>
+    </div>
+
+    @* --- SKILLS SECTION --- *@
+    <div class="row mt-5">
+        <div class="col-12">
+            @* A bottom border separates the sections visually *@
+            <h2 class="mb-4 border-bottom pb-2">Technical Arsenal</h2>
+            
+            @* Using a flexbox layout to space the skill badges evenly *@
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                @* Badges highlight individual skills beautifully *@
+                <span class="badge bg-dark fs-5 p-2">HTML5 & CSS3</span>
+                <span class="badge bg-dark fs-5 p-2">JavaScript</span>
+                <span class="badge bg-dark fs-5 p-2">PHP</span>
+                <span class="badge bg-dark fs-5 p-2">JSON & XML</span>
+                <span class="badge bg-primary fs-5 p-2">Bootstrap CSS</span>
+                <span class="badge bg-success fs-5 p-2">Blazor</span>
+            </div>
+        </div>
+    </div>
+
+    @* --- PROJECTS SECTION --- *@
+    <div class="row mt-5 mb-5">
+        <div class="col-12">
+            <h2 class="mb-4 border-bottom pb-2">Featured Projects</h2>
+        </div>
+
+        @* Project 1 Card *@
+        <div class="col-md-6 mb-4">
+            @* The 'card' class creates a clean box, and 'h-100' ensures side-by-side cards are the same height *@
+            <div class="card h-100 shadow-sm border-0 bg-light">
+                <div class="card-body">
+                    <h4 class="card-title fw-bold">Chatbox</h4>
+                    <p class="card-text">A functional, responsive chatbox and forum interface utilizing JSON-based data communication.</p>
+                </div>
+            </div>
+        </div>
+
+        @* Project 2 Card *@
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow-sm border-0 bg-light">
+                <div class="card-body">
+                    <h4 class="card-title fw-bold">Full-Stack Web Calculator</h4>
+                    <p class="card-text">A comprehensive calculator application featuring a PHP backend and XML logging, built and configured in VS Code.</p>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
